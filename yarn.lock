@@ -5823,6 +5823,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@petamoriken/float16@npm:^1.0.7":
+  version: 1.1.1
+  resolution: "@petamoriken/float16@npm:1.1.1"
+  dependencies:
+    lodash: ">=4.17.5 <5.0.0"
+    lodash-es: ">=4.17.5 <5.0.0"
+  checksum: cd2a39c1a8265de2534696747c3733caf2885989cf3d00f24647e37f0aea97c45db96c2cbac1a0b5a380d1a83f4aaddce6d0fdea14111f4f4f5da56787fb5fe2
+  languageName: node
+  linkType: hard
+
 "@petamoriken/float16@npm:^3.4.7":
   version: 3.5.0
   resolution: "@petamoriken/float16@npm:3.5.0"
@@ -18450,6 +18460,21 @@ __metadata:
   languageName: node
   linkType: hard
 
+"geotiff@npm:1.0.6":
+  version: 1.0.6
+  resolution: "geotiff@npm:1.0.6"
+  dependencies:
+    "@petamoriken/float16": ^1.0.7
+    lerc: ^3.0.0
+    lru-cache: ^6.0.0
+    pako: ^2.0.4
+    parse-headers: ^2.0.2
+    threads: ^1.3.1
+    txml: ^5.0.0
+  checksum: 1ba5fc7fb2d15f82d497c74be15324bc3d264bbe6b465edf839a41974851271c9dd07785b1d69383ec546eb91d3902368a53f7c2c1776ac948932b876113570e
+  languageName: node
+  linkType: hard
+
 "geotiff@npm:^1.0.5":
   version: 1.0.8
   resolution: "geotiff@npm:1.0.8"
@@ -19224,7 +19249,7 @@ __metadata:
     ngtemplate-loader: 2.1.0
     node-notifier: ^10.0.0
     nodemon: 2.0.2
-    ol: 6.7.0
+    ol: 6.8.0
     papaparse: 5.3.0
     pluralize: ^8.0.0
     postcss: 8.3.6
@@ -23490,6 +23515,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"lodash-es@npm:>=4.17.5 <5.0.0":
+  version: 4.18.1
+  resolution: "lodash-es@npm:4.18.1"
+  checksum: 578993943cfa779e784aeed96766484ec6ab15cd855e52c79631de6371ac49fadd6dd9f4719f8d1223ab2bcb0dfbece484f548191dd34d3dd8b39e1af712a343
+  languageName: node
+  linkType: hard
+
 "lodash._reinterpolate@npm:^3.0.0":
   version: 3.0.0
   resolution: "lodash._reinterpolate@npm:3.0.0"
@@ -23639,6 +23671,13 @@ __metadata:
   version: 4.17.21
   resolution: "lodash@npm:4.17.21"
   checksum: eb835a2e51d381e561e508ce932ea50a8e5a68f4ebdd771ea240d3048244a8d13658acbd502cd4829768c56f2e16bdd4340b9ea141297d472517b83868e677f7
+  languageName: node
+  linkType: hard
+
+"lodash@npm:>=4.17.5 <5.0.0":
+  version: 4.18.1
+  resolution: "lodash@npm:4.18.1"
+  checksum: bb5f5b49aad29614e709af02b64c56b0f8b78c6a81434a3c1ae527d2f0f78ca08f9d9fb22aa825a053876c9d2166e9c01f31c356014b5e2bdc0556c057433102
   languageName: node
   linkType: hard
 
@@ -23967,6 +24006,13 @@ __metadata:
   version: 2.4.0
   resolution: "mapbox-to-css-font@npm:2.4.0"
   checksum: 155786e940aa4fa6706ff5393b4cb86856ecb7f119fd4b51d77ff736c7e9a81cb4f7d2833cf1ee727ebc211dd9e7e980aa4edf470dde8972bcc8ed8f62a74b8d
+  languageName: node
+  linkType: hard
+
+"mapbox-to-css-font@npm:^2.4.1":
+  version: 2.4.5
+  resolution: "mapbox-to-css-font@npm:2.4.5"
+  checksum: 8a36114cbe0f5d7f56daae17ddbf11534e06d2f64d665ba53c772f698e5bac11aea1d6760635314a309db8d910682a28f7f70fbd33b6975305e2cd1bb5e10748
   languageName: node
   linkType: hard
 
@@ -25648,6 +25694,17 @@ __metadata:
   languageName: node
   linkType: hard
 
+"ol-mapbox-style@npm:^6.5.1":
+  version: 6.9.0
+  resolution: "ol-mapbox-style@npm:6.9.0"
+  dependencies:
+    "@mapbox/mapbox-gl-style-spec": ^13.20.1
+    mapbox-to-css-font: ^2.4.1
+    webfont-matcher: ^1.1.0
+  checksum: 69c2439f80cf7fea1a01d97cde05b166c3d3ff81c552701ebf5f7abe8e33dad8cc33e664a538cd992319270f01202623a3935cb432970a0d9e84c5e7c9505d1f
+  languageName: node
+  linkType: hard
+
 "ol@npm:6.7.0":
   version: 6.7.0
   resolution: "ol@npm:6.7.0"
@@ -25657,6 +25714,18 @@ __metadata:
     pbf: 3.2.1
     rbush: ^3.0.1
   checksum: 4437ebd5db4bf0fb4e650ce7f8005908283fa64839279cae22b47fd3c79a034cc0e2bcf9f7d22021be65751223d2fcb49ea85761f40a9cacacba87bc5dfa8ca4
+  languageName: node
+  linkType: hard
+
+"ol@npm:6.8.0":
+  version: 6.8.0
+  resolution: "ol@npm:6.8.0"
+  dependencies:
+    geotiff: 1.0.6
+    ol-mapbox-style: ^6.5.1
+    pbf: 3.2.1
+    rbush: ^3.0.1
+  checksum: ae327b4fec93e00fe66a70a23b80bd6e554eb2e3e8314132c68ce377fd5614750c0d5801b05ac98522b7b72f41823fa9c03c3a13654b53ce162ac7baa1d9aab5
   languageName: node
   linkType: hard
 
@@ -29655,6 +29724,17 @@ __metadata:
   languageName: node
   linkType: hard
 
+"readable-stream@npm:2 || 3":
+  version: 3.6.2
+  resolution: "readable-stream@npm:3.6.2"
+  dependencies:
+    inherits: ^2.0.3
+    string_decoder: ^1.1.1
+    util-deprecate: ^1.0.1
+  checksum: bdcbe6c22e846b6af075e32cf8f4751c2576238c5043169a1c221c92ee2878458a816a4ea33f4c67623c0b6827c8a400409bfb3cf0bf3381392d0b1dfb52ac8d
+  languageName: node
+  linkType: hard
+
 "readable-stream@npm:3, readable-stream@npm:^3.0.0, readable-stream@npm:^3.0.2, readable-stream@npm:^3.0.6, readable-stream@npm:^3.4.0, readable-stream@npm:^3.6.0":
   version: 3.6.0
   resolution: "readable-stream@npm:3.6.0"
@@ -32896,7 +32976,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"threads@npm:^1.7.0":
+"threads@npm:^1.3.1, threads@npm:^1.7.0":
   version: 1.7.0
   resolution: "threads@npm:1.7.0"
   dependencies:
@@ -32947,6 +33027,16 @@ __metadata:
     readable-stream: ~2.3.6
     xtend: ~4.0.1
   checksum: beb0f338aa2931e5660ec7bf3ad949e6d2e068c31f4737b9525e5201b824ac40cac6a337224856b56bd1ddd866334bbfb92a9f57cd6f66bc3f18d3d86fc0fe50
+  languageName: node
+  linkType: hard
+
+"through2@npm:^3.0.1":
+  version: 3.0.2
+  resolution: "through2@npm:3.0.2"
+  dependencies:
+    inherits: ^2.0.4
+    readable-stream: 2 || 3
+  checksum: 47c9586c735e7d9cbbc1029f3ff422108212f7cc42e06d5cc9fff7901e659c948143c790e0d0d41b1b5f89f1d1200bdd200c7b72ad34f42f9edbeb32ea49e8b7
   languageName: node
   linkType: hard
 
@@ -33531,6 +33621,15 @@ __metadata:
   version: 0.14.5
   resolution: "tweetnacl@npm:0.14.5"
   checksum: 6061daba1724f59473d99a7bb82e13f211cdf6e31315510ae9656fefd4779851cb927adad90f3b488c8ed77c106adc0421ea8055f6f976ff21b27c5c4e918487
+  languageName: node
+  linkType: hard
+
+"txml@npm:^5.0.0":
+  version: 5.2.1
+  resolution: "txml@npm:5.2.1"
+  dependencies:
+    through2: ^3.0.1
+  checksum: f725a0b772e967da34d8f6d60a5f7c45f1e0fce58669522cbcb31429f81d2ddd39b2aaf59fb1f00bf010c841c76bff2f0f1aa2c09832dcbac177ff3326b9b60d
   languageName: node
   linkType: hard
 
